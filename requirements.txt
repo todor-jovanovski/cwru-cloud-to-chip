@@ -1,0 +1,27 @@
+# Core ML: pinned for reproducibility.
+# TF 2.16 defaults to Keras 3, but tfmot 0.8.0 needs legacy Keras 2 (tf_keras).
+# => install tf_keras AND run with env var TF_USE_LEGACY_KERAS=1 (set in ml code).
+tensorflow==2.16.2
+tf_keras==2.16.0
+tensorflow-model-optimization==0.8.0
+
+# Data / signal handling
+numpy==1.26.4
+scipy==1.13.1          # loads CWRU .mat files
+scikit-learn==1.5.1    # macro-F1, confusion matrix, split helpers
+
+# Tier 1 backend
+fastapi==0.111.1
+uvicorn[standard]==0.30.3
+pydantic==2.8.2
+
+# Plotting / reporting
+matplotlib==3.9.1
+pandas==2.2.2
+
+# Fetching the dataset
+requests==2.32.3
+tqdm==4.66.4
+
+# Tests (split-integrity guards; no TF needed to run them)
+pytest==8.3.2

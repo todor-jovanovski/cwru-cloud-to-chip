@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data: never commit the dataset; it's downloaded via ml/data/download.py
+data/raw/
+data/processed/
+*.mat
+
+# Model artifacts (large/binary). Keep the C array under firmware/ in git.
+*.h5
+*.keras
+*.tflite
+ml/results/artifacts/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Android
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/local.properties
+*.iml
+# Generated model/test assets (regenerate via ml.export_test_data / copy the .tflite)
+mobile/android/app/src/main/assets/*.bin
+mobile/android/app/src/main/assets/*.tflite
+
+# ESP-IDF / PlatformIO
+firmware/esp32-cwru/build/
+firmware/esp32-cwru/.pio/
+firmware/esp32-cwru/sdkconfig
+firmware/esp32-cwru/managed_components/
+
+
+.pytest_cache/
