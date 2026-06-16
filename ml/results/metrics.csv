@@ -1,0 +1,7 @@
+tier,where,model,macro_f1,size_kb,latency_ms,notes
+1,PC (float32 TFLite),baseline f32,0.9502,110.0,0.092,reference float32 baseline
+2,PC (int8 TFLite ref),baseline int8,0.9575,40.9,0.059,PTQ int8 of baseline; phone-tier reference
+2,PC (int8 TFLite ref),baseline pruned50% int8,1.0,40.9,0.059,magnitude prune 50% + PTQ int8
+2,PC (int8 TFLite ref),baseline pruned70% int8,0.9718,40.9,0.059,magnitude prune 70% + PTQ int8
+2,PC (int8 TFLite ref),baseline pruned90% int8,0.7064,40.9,0.059,magnitude prune 90% + PTQ int8 (past the knee)
+3,PC (int8 TFLite ref),esp scaled int8,0.9859,7.3,0.015,scaled architecture + PTQ int8; ESP32-tier reference
