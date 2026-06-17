@@ -1,0 +1,11 @@
+# Classic ESP32 target. No vector/SIMD acceleration: the scaled model is sized accordingly.
+CONFIG_IDF_TARGET="esp32"
+
+# Bump the main task stack a little; TFLite-Micro setup is comfortable here.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# Default 80 MHz flash; CPU at 240 MHz for best inference latency.
+CONFIG_ESP32_DEFAULT_CPU_FREQ_240=y
+
+# Keep the serial monitor readable.
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y

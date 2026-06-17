@@ -1,0 +1,5 @@
+# Managed-component dependencies (fetched by `idf.py reconfigure` from the ESP Component Registry).
+dependencies:
+  esp-tflite-micro: "^1.3.0"
+  idf:
+    version: ">=5.1"
